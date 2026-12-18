@@ -228,6 +228,12 @@ figure.portrait figcaption{margin-top:.75rem;font-size:.9rem;font-weight:600;col
 .award-line{margin:1rem 0 0;display:flex;align-items:flex-start;gap:.5rem;color:var(--dim);line-height:1.65}
 .award-line .icon{margin-top:.2rem;color:var(--accent)}
 
+/* Certificates */
+.cert-card{position:relative;overflow:hidden}
+.cert-card::before{content:"";position:absolute;inset:0 0 auto;height:.35rem;
+  background:linear-gradient(90deg,var(--sky),var(--accent))}
+.cert-card .issuer{display:block;margin-top:.35rem;font-weight:600;color:var(--accent)}
+
 /* Resumes */
 .resume-list{margin:0;padding:0;list-style:none;display:grid;gap:.75rem}
 .resume{display:flex;align-items:center;gap:1rem;border:1px solid var(--border);background:var(--surface);
@@ -285,6 +291,7 @@ footer.contact .intro{margin:.75rem 0 0;max-width:42rem;font-size:1.125rem;line-
     <a class="navlink" href="#projects">Projects</a>
     <a class="navlink" href="#skills">Skills</a>
     <a class="navlink" href="#education">Education</a>
+    <a class="navlink" href="#certificates">Certificates</a>
     <a class="navlink" href="#resumes">Resumes</a>
     <a class="navlink" href="#contact">Contact</a>
   </nav>
@@ -562,6 +569,45 @@ footer.contact .intro{margin:.75rem 0 0;max-width:42rem;font-size:1.125rem;line-
         <p class="award-line">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
           Graduation project graded Excellent — a neural network trained entirely with hand-written CUDA.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="certificates">
+    <div class="sec-head">
+      <h2>Certificates</h2>
+      <p>Formal qualifications and completed training tracks.</p>
+      <div class="bar" aria-hidden="true"></div>
+    </div>
+    <div class="edu-grid">
+      <article class="card edu-card cert-card">
+        <svg class="icon-xl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+        <p class="kicker">Jun 2026</p>
+        <h3>B.Sc. Electrical Engineering</h3>
+        <span class="issuer">Assiut University</span>
+        <p class="body">
+          Computer &amp; Control Systems. Graduation project graded <strong>Excellent</strong>.
+        </p>
+      </article>
+      <article class="card edu-card cert-card">
+        <svg class="icon-xl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+        <p class="kicker">Aug 2025 · 162 hours</p>
+        <h3>Embedded Systems — AVR</h3>
+        <span class="issuer">Information Technology Institute (ITI)</span>
+        <p class="body">
+          Embedded C on ATmega32 — peripherals, communication protocols, sensors and motors,
+          with a Bluetooth / line-follower car capstone.
+        </p>
+      </article>
+      <article class="card edu-card cert-card">
+        <svg class="icon-xl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+        <p class="kicker">Sep 2023</p>
+        <h3>PCB Design Track</h3>
+        <span class="issuer">Ideaspace / ITIDA</span>
+        <p class="body">
+          Schematic capture, footprint selection, PCB layout and routing, and Gerber files
+          in KiCad.
         </p>
       </article>
     </div>
